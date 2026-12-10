@@ -19,8 +19,9 @@
  *****************************************/
 
 module "googleapis" {
-  source      = "terraform-google-modules/cloud-dns/google"
-  version     = "~> 7.0"
+  source  = "terraform-google-modules/cloud-dns/google"
+  version = "~> 7.2"
+
   project_id  = var.project_id
   type        = "private"
   name        = "${local.dns_code}apis"
@@ -58,7 +59,7 @@ moved {
 
 module "gcr" {
   source  = "terraform-google-modules/cloud-dns/google"
-  version = "~> 7.0"
+  version = "~> 7.2"
   count   = var.enable_gcr_dns ? 1 : 0
 
   project_id  = var.project_id
@@ -92,8 +93,9 @@ module "gcr" {
  ***********************************************/
 
 module "pkg_dev" {
-  source      = "terraform-google-modules/cloud-dns/google"
-  version     = "~> 7.0"
+  source  = "terraform-google-modules/cloud-dns/google"
+  version = "~> 7.2"
+
   project_id  = var.project_id
   type        = "private"
   name        = "${local.dns_code}pkg-dev"

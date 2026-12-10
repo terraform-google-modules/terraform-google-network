@@ -22,7 +22,7 @@
 
 module "private_service_connect" {
   source  = "terraform-google-modules/network/google//modules/private-service-connect"
-  version = "~> 18.0"
+  version = "~> 18.3"
 
   project_id                 = var.project_id
   network_self_link          = module.simple_vpc.network_self_link
@@ -32,7 +32,7 @@ module "private_service_connect" {
 
 module "simple_vpc" {
   source       = "terraform-google-modules/network/google"
-  version      = "~> 18.0"
+  version      = "~> 18.3"
   project_id   = var.project_id
   network_name = "my-custom-network"
   mtu          = 1460

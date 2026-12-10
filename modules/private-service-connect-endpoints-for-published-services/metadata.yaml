@@ -228,6 +228,6 @@ spec:
       - servicenetworking.googleapis.com
     providerVersions:
       - source: hashicorp/google
-        version: ">= 7.11, < 8"
+        version: ">= 7.11, < 9"
       - source: hashicorp/google-beta
-        version: ">= 7.11, < 8"
+        version: ">= 7.11, < 9"

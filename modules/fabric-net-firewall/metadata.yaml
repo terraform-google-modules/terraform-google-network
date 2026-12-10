@@ -232,4 +232,4 @@ spec:
       - servicenetworking.googleapis.com
     providerVersions:
       - source: hashicorp/google
-        version: ">= 2.12, < 8"
+        version: ">= 2.12, < 9"
