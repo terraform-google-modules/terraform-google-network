@@ -9,7 +9,7 @@ Basic usage of this submodule is as follows:
 ```hcl
 module "ncc" {
     source  = "terraform-google-modules/network/google//modules/network-connectivity-center"
-    version = "~> 18.3"
+    version = "~> 18.4"
 
     project_id   = "<PROJECT ID>"
 }

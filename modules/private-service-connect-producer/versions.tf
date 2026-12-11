@@ -24,10 +24,10 @@ terraform {
   }
 
   provider_meta "google" {
-    module_name = "blueprints/terraform/terraform-google-network:private-service-connect-producer/v18.3.1"
+    module_name = "blueprints/terraform/terraform-google-network:private-service-connect-producer/v18.4.0"
   }
 
   provider_meta "google-beta" {
-    module_name = "blueprints/terraform/terraform-google-network:private-service-connect-producer/v18.3.1"
+    module_name = "blueprints/terraform/terraform-google-network:private-service-connect-producer/v18.4.0"
   }
 }

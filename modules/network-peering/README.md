@@ -14,7 +14,7 @@ Basic usage of this module is as follows:
 ```hcl
 module "peering" {
   source  = "terraform-google-modules/network/google//modules/network-peering"
-  version = "~> 18.3"
+  version = "~> 18.4"
 
   prefix        = "name-prefix"
   local_network = "<FIRST NETWORK SELF LINK>"

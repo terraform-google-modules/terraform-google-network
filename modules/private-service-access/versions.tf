@@ -29,6 +29,6 @@ terraform {
   }
 
   provider_meta "google" {
-    module_name = "blueprints/terraform/terraform-google-network:private-service-access/v18.3.1"
+    module_name = "blueprints/terraform/terraform-google-network:private-service-access/v18.4.0"
   }
 }
