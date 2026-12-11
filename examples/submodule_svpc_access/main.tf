@@ -45,7 +45,7 @@ module "net-vpc-shared" {
 
 module "net-svpc-access" {
   source  = "terraform-google-modules/network/google//modules/fabric-net-svpc-access"
-  version = "~> 18.0"
+  version = "~> 18.3"
 
   host_project_id     = module.net-vpc-shared.project_id
   service_project_ids = [var.service_project_id]

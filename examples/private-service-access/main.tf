@@ -16,7 +16,7 @@
 
 module "vpc" {
   source  = "terraform-google-modules/network/google"
-  version = "18.3"
+  version = "~> 18.3"
 
   project_id   = var.project_id
   network_name = "example-psa-vpc"

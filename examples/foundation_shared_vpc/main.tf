@@ -29,7 +29,8 @@ locals {
 }
 
 module "main" {
-  source = "../../modules/foundation/network"
+  source  = "terraform-google-modules/network/google//modules/foundation/network"
+  version = "~> 18.3"
 
   project_id                      = var.project_id
   vpc_name                        = var.network_name

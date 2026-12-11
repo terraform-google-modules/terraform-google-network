@@ -219,8 +219,9 @@ module "firewal_policy" {
 }
 
 module "firewal_policy_no_rule" {
-  source        = "terraform-google-modules/network/google//modules/network-firewall-policy"
-  version       = "~> 18.3"
+  source  = "terraform-google-modules/network/google//modules/network-firewall-policy"
+  version = "~> 18.3"
+
   project_id    = var.project_id
   policy_name   = "${local.prefix}-firewall-policy-no-rules-${random_string.random_suffix.result}"
   description   = "${local.prefix} test firewall policy without any rules"

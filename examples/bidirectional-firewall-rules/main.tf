@@ -176,8 +176,9 @@ locals {
 }
 
 module "test-vpc-module" {
-  source       = "terraform-google-modules/network/google"
-  version      = "~> 18.3"
+  source  = "terraform-google-modules/network/google"
+  version = "~> 18.3"
+
   project_id   = var.project_id
   network_name = var.network_name
 
@@ -199,16 +200,18 @@ module "test-vpc-module" {
 
 
 module "test-firewall-submodule" {
-  source       = "terraform-google-modules/network/google//modules/firewall-rules"
-  version      = "~> 18.3"
+  source  = "terraform-google-modules/network/google//modules/firewall-rules"
+  version = "~> 18.3"
+
   project_id   = var.project_id
   network_name = module.test-vpc-module.network_name
   rules        = local.custom_rules
 }
 
 module "test-firewall-submodule-ing-egr" {
-  source        = "terraform-google-modules/network/google//modules/firewall-rules"
-  version       = "~> 18.3"
+  source  = "terraform-google-modules/network/google//modules/firewall-rules"
+  version = "~> 18.3"
+
   project_id    = var.project_id
   network_name  = module.test-vpc-module.network_name
   ingress_rules = local.custom_rules_ingress

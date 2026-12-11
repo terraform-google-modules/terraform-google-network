@@ -117,8 +117,9 @@ locals {
 
 
 module "test-firewall-submodule" {
-  source                  = "terraform-google-modules/network/google//modules/fabric-net-firewall"
-  version                 = "~> 18.3"
+  source  = "terraform-google-modules/network/google//modules/fabric-net-firewall"
+  version = "~> 18.3"
+
   project_id              = var.project_id
   network                 = module.test-vpc-module.network_name
   internal_ranges_enabled = true
