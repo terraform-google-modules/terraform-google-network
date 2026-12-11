@@ -8,12 +8,13 @@ Variable `rules` details are available [here](#firwall-policy-rules-format). Hig
 
 ```
 module "network_firewall_policy" {
-  source       = "terraform-google-modules/network/google//modules/network-firewall-policy"
-  version      = "~> 11.0"
-  project_id   = var.project_id
-  policy_name  = "my-firewall-policy"
-  description  = "Test firewall policy"
-  target_vpcs  = [var.vpc1_id, var.vpc2_id]
+  source  = "terraform-google-modules/network/google//modules/network-firewall-policy"
+  version = "~> 18.3"
+
+  project_id  = var.project_id
+  policy_name = "my-firewall-policy"
+  description = "Test firewall policy"
+  target_vpcs = [var.vpc1_id, var.vpc2_id]
 
   rules = [
     {},
@@ -28,12 +29,13 @@ There are examples included for [global](https://github.com/terraform-google-mod
 
 ```hcl
 module "network_firewall_policy" {
-  source       = "terraform-google-modules/network/google//modules/network-firewall-policy"
-  version      = "~> 11.0"
-  project_id   = var.project_id
-  policy_name  = "my-firewall-policy"
-  description  = "Test firewall policy"
-  target_vpcs  = [var.vpc1_id, var.vpc2_id]
+  source  = "terraform-google-modules/network/google//modules/network-firewall-policy"
+  version = "~> 18.3"
+
+  project_id  = var.project_id
+  policy_name = "my-firewall-policy"
+  description = "Test firewall policy"
+  target_vpcs = [var.vpc1_id, var.vpc2_id]
 
   rules = [
 

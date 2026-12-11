@@ -36,9 +36,9 @@ resource "google_compute_subnetwork" "producer_subnetwork" {
 
 module "test_ilb" {
   source  = "GoogleCloudPlatform/lb-internal/google"
-  version = "~> 7.0"
+  version = "~> 9.1"
 
-  project     = var.project_id
+  project_id  = var.project_id
   network     = google_compute_network.producer_network.name
   subnetwork  = local.subnet_name
   region      = var.region
@@ -67,7 +67,7 @@ module "test_ilb" {
 
 module "test_service_attachment" {
   source  = "terraform-google-modules/network/google//modules/private-service-connect-producer"
-  version = "~> 18.0"
+  version = "~> 18.3"
 
   project_id = var.project_id
   network    = google_compute_network.producer_network.name

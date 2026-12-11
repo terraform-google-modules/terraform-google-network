@@ -157,4 +157,4 @@ spec:
       - servicenetworking.googleapis.com
     providerVersions:
       - source: hashicorp/google-beta
-        version: ">= 3.62, < 8"
+        version: ">= 3.62, < 9"

@@ -18,8 +18,8 @@ Basic usage of this module is as follows:
 
 ```hcl
 module "net-shared-vpc-access" {
-  source              = "terraform-google-modules/network/google//modules/fabric-net-svpc-access"
-  version             = "~> 11.0"
+  source  = "terraform-google-modules/network/google//modules/fabric-net-svpc-access"
+  version = "~> 18.3"
 
   host_project_id     = "my-host-project-id"
   service_project_num = 1

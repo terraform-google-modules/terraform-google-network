@@ -16,7 +16,7 @@
 
 module "network_connectivity_center" {
   source  = "terraform-google-modules/network/google//modules/network-connectivity-center"
-  version = "~> 18.0"
+  version = "~> 18.3"
 
 
   project_id   = var.project_id
@@ -75,7 +75,7 @@ module "network_connectivity_center" {
 
 module "network_connectivity_center_star" {
   source  = "terraform-google-modules/network/google//modules/network-connectivity-center"
-  version = "~> 18.0"
+  version = "~> 18.3"
 
   project_id   = var.project_id
   ncc_hub_name = "${var.ncc_hub_name}-star"
@@ -108,7 +108,7 @@ module "network_connectivity_center_star" {
 ################################
 module "vpc_spoke_vpc" {
   source  = "terraform-google-modules/network/google"
-  version = "~> 18.0"
+  version = "~> 18.3"
 
   project_id   = var.project_id
   network_name = var.vpc_spoke_vpc_name
@@ -138,8 +138,9 @@ module "vpc_spoke_vpc" {
 ################################
 # Simulates an on-prem network that will be connected over VPN
 module "vpn_spoke_remote_vpc" {
-  source       = "terraform-google-modules/network/google"
-  version      = "~> 18.1.0"
+  source  = "terraform-google-modules/network/google"
+  version = "~> 18.3"
+
   project_id   = var.project_id
   network_name = var.vpn_spoke_remote_vpc_name
   routing_mode = "GLOBAL"
@@ -164,8 +165,9 @@ module "vpn_spoke_remote_vpc" {
 }
 
 module "vpn_spoke_local_vpc" {
-  source       = "terraform-google-modules/network/google"
-  version      = "~> 18.1.0"
+  source  = "terraform-google-modules/network/google"
+  version = "~> 18.3"
+
   project_id   = var.project_id
   network_name = var.vpn_spoke_local_vpc_name
   routing_mode = "GLOBAL"
@@ -174,7 +176,7 @@ module "vpn_spoke_local_vpc" {
 
 module "remote_to_local_vpn" {
   source  = "terraform-google-modules/vpn/google//modules/vpn_ha"
-  version = "~> 7.0"
+  version = "~> 7.1"
 
   project_id       = var.project_id
   region           = var.vpn_region
@@ -212,7 +214,7 @@ module "remote_to_local_vpn" {
 
 module "local_to_remote_vpn" {
   source  = "terraform-google-modules/vpn/google//modules/vpn_ha"
-  version = "~> 7.0"
+  version = "~> 7.1"
 
   project_id       = var.project_id
   region           = var.vpn_region
@@ -263,8 +265,9 @@ resource "random_shuffle" "zone" {
 }
 
 module "router_appliance_spoke_vpc" {
-  source       = "terraform-google-modules/network/google"
-  version      = "~> 18.1.0"
+  source  = "terraform-google-modules/network/google"
+  version = "~> 18.3"
+
   project_id   = var.project_id
   network_name = var.router_appliance_vpc_name
   routing_mode = "GLOBAL"

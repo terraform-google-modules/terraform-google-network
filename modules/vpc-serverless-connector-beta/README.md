@@ -13,7 +13,9 @@ Basic usage of this submodule is as follows:
 
 ```hcl
 module "serverless-connector" {
-  source     = "terraform-google-modules/network/google//modules/vpc-serverless-connector-beta"
+  source  = "terraform-google-modules/network/google//modules/vpc-serverless-connector-beta"
+  version = "~> 18.3"
+
   project_id = <PROJECT ID>
   vpc_connectors = [{
     name            = "central-serverless"

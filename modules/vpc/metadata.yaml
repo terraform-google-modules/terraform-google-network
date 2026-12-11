@@ -208,6 +208,6 @@ spec:
       - servicenetworking.googleapis.com
     providerVersions:
       - source: hashicorp/google
-        version: ">= 6.19, < 8"
+        version: ">= 6.19, < 9"
       - source: hashicorp/google-beta
-        version: ">= 6.19, < 8"
+        version: ">= 6.19, < 9"

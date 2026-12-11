@@ -41,7 +41,7 @@ resource "google_folder" "folder3" {
 
 module "project" {
   source  = "terraform-google-modules/project-factory/google"
-  version = "~> 18.0"
+  version = "~> 18.4"
 
   name              = "ci-network"
   random_project_id = "true"
@@ -66,7 +66,7 @@ module "project" {
 
 module "private_service_connect_producer_project" {
   source  = "terraform-google-modules/project-factory/google"
-  version = "~> 18.0"
+  version = "~> 18.4"
 
   name              = "ci-producer-network"
   random_project_id = "true"

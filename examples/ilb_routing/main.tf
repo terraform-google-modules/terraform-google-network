@@ -16,7 +16,7 @@
 
 module "vpc" {
   source  = "terraform-google-modules/network/google//modules/vpc"
-  version = "~> 18.0"
+  version = "~> 18.3"
 
   network_name = var.network_name
   project_id   = var.project_id
@@ -24,7 +24,7 @@ module "vpc" {
 
 module "subnets" {
   source  = "terraform-google-modules/network/google//modules/subnets-beta"
-  version = "~> 18.0"
+  version = "~> 18.3"
 
   project_id   = var.project_id
   network_name = module.vpc.network_name
@@ -47,7 +47,7 @@ module "subnets" {
 
 module "subnets-backup" {
   source  = "terraform-google-modules/network/google//modules/subnets-beta"
-  version = "~> 18.0"
+  version = "~> 18.3"
 
   project_id   = var.project_id
   network_name = module.vpc.network_name
@@ -96,7 +96,9 @@ resource "google_compute_forwarding_rule" "this" {
 }
 
 module "routes" {
-  source       = "../../modules/routes-beta"
+  source  = "terraform-google-modules/network/google//modules/routes-beta"
+  version = "~> 18.3"
+
   project_id   = var.project_id
   network_name = module.vpc.network_name
   routes_count = 2

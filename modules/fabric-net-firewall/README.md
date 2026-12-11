@@ -41,7 +41,9 @@ Basic usage of this module is as follows:
 
 ```hcl
 module "net-firewall" {
-  source                  = "terraform-google-modules/network/google//modules/fabric-net-firewall"
+  source  = "terraform-google-modules/network/google//modules/fabric-net-firewall"
+  version = "~> 18.3"
+
   project_id              = "my-project"
   network                 = "my-vpc"
   internal_ranges_enabled = true

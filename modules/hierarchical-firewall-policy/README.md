@@ -8,8 +8,8 @@ Variable `rules` details are available [here](#firwall-policy-rules-format). Hig
 
 ```
 module "hierarchical_firewall_policy" {
-  source         = "terraform-google-modules/network/google//modules/hierarchical-firewall-policy"
-  version        = "~> 11.0"
+  source  = "terraform-google-modules/network/google//modules/hierarchical-firewall-policy"
+  version = "~> 18.3"
 
   parent_node    = "folders/123456789012"
   policy_name    = "test-policy"

@@ -26,7 +26,8 @@ If you need to create more than one peering for the same VPC Network `(A -> B, A
 
 ```hcl
 module "peering-a-b" {
-  source = "terraform-google-modules/network/google//modules/network-peering"
+  source  = "terraform-google-modules/network/google//modules/network-peering"
+  version = "~> 18.3"
 
   prefix        = "name-prefix"
   local_network = "<A NETWORK SELF LINK>"
@@ -34,7 +35,8 @@ module "peering-a-b" {
 }
 
 module "peering-a-c" {
-  source = "terraform-google-modules/network/google//modules/network-peering"
+  source  = "terraform-google-modules/network/google//modules/network-peering"
+  version = "~> 18.3"
 
   prefix        = "name-prefix"
   local_network = "<A NETWORK SELF LINK>"

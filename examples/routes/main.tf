@@ -22,8 +22,10 @@
 
 # [START vpc_static_route_create]
 module "google_compute_route" {
-  source       = "../../modules/routes" #adding local path
-  project_id   = var.project_id         # Replace this with your project ID in quotes
+  source  = "terraform-google-modules/network/google//modules/routes"
+  version = "~> 18.3"
+
+  project_id   = var.project_id # Replace this with your project ID in quotes
   network_name = "default"
 
   routes = [
