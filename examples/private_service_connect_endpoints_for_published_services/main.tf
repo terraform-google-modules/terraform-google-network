@@ -47,9 +47,9 @@ resource "google_compute_subnetwork" "producer_subnetwork" {
 
 module "test-ilb" {
   source  = "GoogleCloudPlatform/lb-internal/google"
-  version = "~> 7.0"
+  version = "~> 9.1"
 
-  project     = var.private_service_connect_producer_project_id
+  project_id  = var.private_service_connect_producer_project_id
   network     = google_compute_network.producer_network.name
   subnetwork  = google_compute_subnetwork.producer_subnetwork.name
   region      = var.region
