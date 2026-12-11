@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [18.4.0](https://github.com/terraform-google-modules/terraform-google-network/compare/v18.3.1...v18.4.0) (2026-12-11)
+
+
+### Features
+
+* bump module dependencies to Terraform Google Provider V8 ([#731](https://github.com/terraform-google-modules/terraform-google-network/issues/731)) ([2426dda](https://github.com/terraform-google-modules/terraform-google-network/commit/2426dda378fa34169258eeef278065365b570e0f))
+
 ## [18.3.1](https://github.com/terraform-google-modules/terraform-google-network/compare/v18.3.0...v18.3.1) (2026-10-08)
 
 

@@ -42,7 +42,7 @@ Basic usage of this module is as follows:
 ```hcl
 module "net-firewall" {
   source  = "terraform-google-modules/network/google//modules/fabric-net-firewall"
-  version = "~> 18.3"
+  version = "~> 18.4"
 
   project_id              = "my-project"
   network                 = "my-vpc"

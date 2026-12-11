@@ -9,7 +9,7 @@ Variable `rules` details are available [here](#rules). Basic usage of this modul
 ```hcl
 module "firewall_rules" {
   source  = "terraform-google-modules/network/google//modules/firewall-rules"
-  version = "~> 18.3"
+  version = "~> 18.4"
 
   project_id   = var.project_id
   network_name = module.vpc.network_name
